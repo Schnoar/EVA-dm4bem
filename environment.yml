@@ -4,9 +4,10 @@ channels:
   - conda-forge
 
 dependencies:
-  - python=3.13.4
-  - jupyter=1.1.1
-  - jupyterlab=4.6.4
+dependencies:
+python=3.12
+jupyter=1.1.1
+jupyterlab=4.5.9
   - matplotlib=3.11.2
   - numpy=2.5.4
   - scipy=1.18.1
