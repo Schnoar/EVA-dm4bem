@@ -1,1 +1,3 @@
-https://mybinder.org/v2/gh/Schnoar/EVA-dm4bem/HEAD
+
+[![Launch with Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Schnoar/EVA-dm4bem/HEAD)
+
